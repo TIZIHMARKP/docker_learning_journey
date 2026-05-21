@@ -1,4 +1,4 @@
-FROM node:19-alphine
+FROM node:22.12
 
 COPY package.json /app/
 COPY src /app/
